@@ -1,0 +1,5 @@
+{
+  "name": "MBTI Training Assessor",
+  "description": "An automated assessment tool to determine Leadership and Team-building training needs based on MBTI dimensions.",
+  "requestFramePermissions": []
+}
